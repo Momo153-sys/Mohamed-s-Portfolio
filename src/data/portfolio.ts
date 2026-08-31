@@ -12,23 +12,34 @@ export const profile = {
 export const skills = [
   {
     category: "Frontend",
-    items: ["React", "TypeScript", "Next.js", "TanStack Query", "Tailwind CSS"],
+    items: ["React", "JavaScript", "TypeScript", "Next.js", "TanStack Query", "Tailwind CSS"],
     },
   {
     category: "Backend",
-    items: ["Node.js", "SQL", "MongoDB", "Appwrite", "REST APIs"],
+    items: ["Node.js", "Express.js", "PostgreSQL", "MySQL", "MongoDB", "REST APIs"],
   },
   {
     category: "Systems",
-    items: ["WebSockets", "State Management", "Event-Driven Architecture"],
+    items: ["WebSockets", "State Management", "Event-Driven Architecture", "Authentication / Authorization"],
   },
   {
     category: "Tools",
-    items: ["Git", "Docker", "AWS", "Vercel", "CI/CD"],
+    items: ["Git", "Docker", "AWS", "Vercel", "CI/CD", "Supabase"],
   },
 ] as const;
 
 export const projects = [
+  {
+    title: "MD SERVICE: International Student Platform",
+    summary:
+      "A comprehensive web platform streamlining academic opportunities, university catalogs, and pre-registration workflows for international students.",
+    problem: "Navigating university admissions, program requirements, and pre-registration procedures across Turkish institutions is fragmented and complex for prospective international students.",
+    solution: "Built a full-stack educational agency platform utilizing TanStack Start and Supabase to deliver structured university catalogs, automated pre-registration workflows, document guides, and administrative management dashboards.",
+    stack: ["TanStack Start", "Vite", "Tailwind CSS", "Supabase", "TypeScript", "Vercel"],
+    github: "https://github.com/Momo153-sys/MD-SERVICE", // Update with your actual repo link if different
+    demo: "https://md-service-mu.vercel.app/",
+    accent: "from-primary/30 to-accent/20",
+},
   {
     title: "Collaborative Whiteboard by Mohamed", 
     summary:
@@ -94,7 +105,7 @@ export const projects = [
     solution: "Built a robust Node.js/Express server using EJS for dynamic templating and MongoDB for flexible data persistence and complex querying.",
     stack: ["Node.js", "Express", "MongoDB", "EJS", "Bootstrap"],
     github: "https://github.com/Momo153-sys/blog-project",
-    demo: "-", 
+    demo: "https://github.com/Momo153-sys/blog-project", 
     accent: "from-accent/30 to-primary/20",
 },
 {
@@ -105,7 +116,7 @@ export const projects = [
     solution: "Engineered an Express-based backend with MongoDB to manage a complex state machine for orders (Pending/Fullfilled) and implemented Multer-based media pipelines for product management.",
     stack: ["Node.js", "Express", "MongoDB", "Bcrypt", "Multer", "EJS"],
     github: "https://github.com/Momo153-sys/shop-project",
-    demo: "-",
+    demo: "https://github.com/Momo153-s-project",
     accent: "from-primary/30 to-accent/20",
 },
 ] as const;
