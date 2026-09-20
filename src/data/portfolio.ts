@@ -48,7 +48,7 @@ export const projects = [
     solution: "Engineered a custom rendering engine using the HTML5 Canvas API and optimized WebSocket payloads to broadcast real-time vector data via Appwrite.",
     stack: ["Next.js", "TypeScript", "Appwrite", "Canvas API", "TanStack Query"],
     github: "https://github.com/Momo153-sys/Collaborative-Whiteboard",
-    demo: "https://superb-dodol-7b1481.netlify.app",
+    demo: "https://collaborative-whiteboard-ruddy-two.vercel.app",
     accent: "from-accent/30 to-primary/20",
 },
   {
@@ -116,7 +116,7 @@ export const projects = [
     solution: "Engineered an Express-based backend with MongoDB to manage a complex state machine for orders (Pending/Fullfilled) and implemented Multer-based media pipelines for product management.",
     stack: ["Node.js", "Express", "MongoDB", "Bcrypt", "Multer", "EJS"],
     github: "https://github.com/Momo153-sys/shop-project",
-    demo: "https://github.com/Momo153-s-project",
+    demo: "https://github.com/Momo153-sys/shop-project",
     accent: "from-primary/30 to-accent/20",
 },
 ] as const;
