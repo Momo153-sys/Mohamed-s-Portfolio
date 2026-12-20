@@ -6,132 +6,289 @@ export const profile = {
   email: "mohameddoum2000@gmail.com",
   github: "https://github.com/Momo153-sys",
   linkedin: "https://www.linkedin.com/in/mohamed-samba-doumbia-136072238/",
-  resume: "/resume.pdf",
+  resume: "/public/Resume.pdf",
 };
+
 
 export const skills = [
   {
     category: "Frontend",
-    items: ["React", "JavaScript", "TypeScript", "Next.js", "TanStack Query", "Tailwind CSS"],
-    },
+    items: [
+      "React",
+      "JavaScript",
+      "TypeScript",
+      "Next.js",
+      "TanStack Query",
+      "Tailwind CSS",
+    ],
+  },
   {
     category: "Backend",
-    items: ["Node.js", "Express.js", "PostgreSQL", "MySQL", "MongoDB", "REST APIs"],
+    items: [
+      "Node.js",
+      "Express.js",
+      "PostgreSQL",
+      "MySQL",
+      "MongoDB",
+      "REST APIs",
+      "GraphQL",
+    ],
   },
   {
-    category: "Systems",
-    items: ["WebSockets", "State Management", "Event-Driven Architecture", "Authentication / Authorization"],
+    category: "AI & Machine Learning",
+    items: [
+      "Python",
+      "Scikit-learn",
+      "Pandas",
+      "NumPy",
+      "Classification",
+      "Model Evaluation",
+      "LLM Integration",
+    ],
   },
   {
-    category: "Tools",
-    items: ["Git", "Docker", "AWS", "Vercel", "CI/CD", "Supabase"],
+    category: "Systems & Architecture",
+    items: [
+      "WebSockets",
+      "State Management",
+      "Event-Driven Architecture",
+      "Authentication / Authorization",
+      "Offline-First Applications",
+    ],
+  },
+  {
+    category: "Tools & Infrastructure",
+    items: [
+      "Git",
+      "Docker",
+      "AWS",
+      "Vercel",
+      "CI/CD",
+      "Supabase",
+    ],
   },
 ] as const;
 
+
+
 export const projects = [
   {
-    title: "MD SERVICE: International Student Platform",
+    title: "Offmate — Offline AI Assistant",
     summary:
-      "A comprehensive web platform streamlining academic opportunities, university catalogs, and pre-registration workflows for international students.",
-    problem: "Navigating university admissions, program requirements, and pre-registration procedures across Turkish institutions is fragmented and complex for prospective international students.",
-    solution: "Built a full-stack educational agency platform utilizing TanStack Start and Supabase to deliver structured university catalogs, automated pre-registration workflows, document guides, and administrative management dashboards.",
-    stack: ["TanStack Start", "Vite", "Tailwind CSS", "Supabase", "TypeScript", "Vercel"],
-    github: "https://github.com/Momo153-sys/MD-SERVICE", // Update with your actual repo link if different
+      "An offline-first AI assistant designed to provide private, locally processed AI interactions without relying on continuous internet connectivity.",
+    problem:
+      "Most AI assistants depend on cloud infrastructure, creating connectivity limitations, privacy concerns, and dependency on external services.",
+    solution:
+      "Developed an offline AI application using WebLLM and browser-based model inference, with local data persistence and resource management to support a more independent AI experience.",
+    stack: [
+      "React",
+      "TypeScript",
+      "WebLLM",
+      "Llama 3.2",
+      "IndexedDB",
+      "Vite",
+      "Tailwind CSS",
+    ],
+    github: "https://github.com/Momo153-sys/Offmate",
+    accent: "from-primary/30 to-accent/20",
+  },
+  {
+    title: "RouteReady — Offline Transit Planner",
+    summary:
+      "An offline-first Istanbul public transportation application designed to make route information accessible even without an internet connection.",
+    problem:
+      "Accessing reliable public transportation information while commuting can be difficult when connectivity is limited.",
+    solution:
+      "Built a transit application using GTFS transportation data, React, and Dexie for local data persistence, enabling users to access essential route information offline.",
+    stack: [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Dexie",
+      "IndexedDB",
+      "GTFS",
+      "Tailwind CSS",
+    ],
+    github: "https://github.com/Momo153-sys/RouteReady",
+    demo: "https://routeready-1kd3.onrender.com",
+    accent: "from-accent/30 to-primary/20",
+  },
+  {
+    title: "MD SERVICES — International Student Platform",
+    summary:
+      "A full-stack educational services platform streamlining university discovery, academic opportunities, and pre-registration workflows for international students.",
+    problem:
+      "Navigating university admissions, program requirements, and pre-registration procedures across Turkish institutions can be fragmented and complex.",
+    solution:
+      "Built a full-stack platform featuring structured university catalogs, pre-registration workflows, document guides, and administrative management capabilities.",
+    stack: [
+      "TanStack Start",
+      "Vite",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Supabase",
+      "Vercel",
+    ],
+    github: "https://github.com/Momo153-sys/MD-SERVICE",
     demo: "https://md-service-mu.vercel.app/",
     accent: "from-primary/30 to-accent/20",
-},
+  },
   {
-    title: "Collaborative Whiteboard by Mohamed", 
+    title: "Collaborative Whiteboard",
     summary:
-      "A high-performance collaborative workspace for real-time visual brainstorming and vector-based drawing.",
-    problem: "Rendering complex shapes and synchronizing thousands of stroke coordinates across multiple clients without lag.",
-    solution: "Engineered a custom rendering engine using the HTML5 Canvas API and optimized WebSocket payloads to broadcast real-time vector data via Appwrite.",
-    stack: ["Next.js", "TypeScript", "Appwrite", "Canvas API", "TanStack Query"],
+      "A real-time collaborative workspace for visual brainstorming and interactive vector-based drawing.",
+    problem:
+      "Synchronizing drawing operations and maintaining a responsive experience across multiple connected users requires efficient real-time communication.",
+    solution:
+      "Developed a collaborative drawing application using the HTML5 Canvas API, WebSockets, and Appwrite to synchronize drawing activity between users.",
+    stack: [
+      "Next.js",
+      "TypeScript",
+      "Appwrite",
+      "Canvas API",
+      "TanStack Query",
+    ],
     github: "https://github.com/Momo153-sys/Collaborative-Whiteboard",
     demo: "https://collaborative-whiteboard-ruddy-two.vercel.app",
     accent: "from-accent/30 to-primary/20",
-},
+  },
   {
-    title: "MoChat App", 
+    title: "Credit Card Fraud Detection",
     summary:
-      "A real-time messaging suite with instant delivery, global presence tracking, and persistent message history.",
-    problem: "Handling race conditions and state mismatches in high-frequency real-time environments.",
-    solution: "Developed an event-driven architecture using Appwrite WebSockets for data streaming and TanStack Query for robust cache management and background synchronization.",
-    stack: ["React", "TypeScript", "Appwrite", "TanStack Query", "Tailwind CSS"],
+      "A machine learning classification project focused on identifying fraudulent credit card transactions in a highly imbalanced dataset.",
+    problem:
+      "Fraudulent transactions represent a very small proportion of transaction data, making accurate detection difficult while maintaining a reasonable false-positive rate.",
+    solution:
+      "Developed and evaluated classification models using stratified cross-validation and metrics including precision, recall, F1-score, and average precision to assess fraud detection performance.",
+    stack: [
+      "Python",
+      "Pandas",
+      "NumPy",
+      "Scikit-learn",
+      "Matplotlib",
+      "Seaborn",
+      "Machine Learning",
+    ],
+    github: "https://github.com/Momo153-sys/Credit-Card-Fraud-Detection",
+    accent: "from-primary/30 to-accent/20",
+  },
+  {
+    title: "MoChat — Real-Time Messaging",
+    summary:
+      "A real-time messaging application featuring instant communication, user presence, and persistent message history.",
+    problem:
+      "Maintaining consistent application state and synchronizing messages across multiple connected users requires reliable real-time communication.",
+    solution:
+      "Implemented an event-driven messaging experience using Appwrite WebSockets and TanStack Query for real-time updates and client-side cache synchronization.",
+    stack: [
+      "React",
+      "TypeScript",
+      "Appwrite",
+      "TanStack Query",
+      "Tailwind CSS",
+    ],
     github: "https://github.com/Momo153-sys/Realtime-Chat-App",
     demo: "https://realtime-chat-app-seven-sepia.vercel.app/",
     accent: "from-primary/30 to-accent/20",
-},
-  
-  
+  },
   {
-    title: "Sentiment Analysis AI", // Suggestion: Something sleek and AI-focused
+    title: "Wholesale Customer Classification",
     summary:
-      "A natural language processing (NLP) tool that analyzes text sentiment in real-time to gauge emotional tone and intent.",
-    problem: "Raw text data is often difficult to quantify for internal communication and feedback loops.",
-    solution: "Developed a Python-based sentiment engine using NLTK/TextBlob and exposed it via a RESTful API to a lightweight, responsive frontend.",
-    stack: ["Python", "Flask/FastAPI", "NLP", "HTML5", "CSS3", "JavaScript"],
+      "A supervised machine learning project classifying wholesale customers into HoReCa and Retail business channels using annual spending patterns.",
+    problem:
+      "Identifying customer business channels from purchasing behavior requires understanding spending patterns across multiple product categories.",
+    solution:
+      "Implemented and compared K-Nearest Neighbors and Decision Tree classifiers, applying data preprocessing, feature scaling, cross-validation, and classification metrics to evaluate model performance.",
+    stack: [
+      "Python",
+      "Pandas",
+      "NumPy",
+      "Scikit-learn",
+      "Matplotlib",
+      "Seaborn",
+      "KNN",
+      "Decision Trees",
+    ],
+    github: "https://github.com/Momo153-sys/Wholesale-Customers-Data-Classification",
+    accent: "from-accent/30 to-primary/20",
+  },
+  {
+    title: "Breast Cancer Classification",
+    summary:
+      "A supervised machine learning project predicting whether breast tumors are benign or malignant using diagnostic measurements.",
+    problem:
+      "Accurately distinguishing malignant tumors from benign ones requires careful model evaluation, particularly when false negatives can have serious consequences.",
+    solution:
+      "Developed and compared KNN and Decision Tree classifiers using stratified train-test splitting, feature standardization, cross-validation, and precision, recall, and F1-score evaluation.",
+    stack: [
+      "Python",
+      "Pandas",
+      "NumPy",
+      "Scikit-learn",
+      "Matplotlib",
+      "Seaborn",
+      "KNN",
+      "Decision Trees",
+    ],
+    github: "https://github.com/Momo153-sys/Breast-Cancer-Dataset-Classification",
+    accent: "from-primary/30 to-accent/20",
+  },
+  {
+    title: "Sentiment Analysis AI",
+    summary:
+      "A natural language processing application that analyzes text to identify sentiment and emotional tone.",
+    problem:
+      "Understanding sentiment in unstructured text requires converting natural language into meaningful analytical results.",
+    solution:
+      "Developed a Python-based sentiment analysis engine and connected it to a lightweight web interface for interactive text analysis.",
+    stack: [
+      "Python",
+      "NLP",
+      "NLTK",
+      "TextBlob",
+      "JavaScript",
+      "HTML5",
+      "CSS3",
+    ],
     github: "https://github.com/Momo153-sys/Sentiment-Analysis-Model",
     demo: "https://momo153-sys.github.io/Sentiment-Analysis-Model/",
-    accent: "from-primary/30 to-accent/20",
-},
-  {
-    title: "Tic-Tac-Toe with AI", 
-    summary:
-      "An unbeatable AI opponent powered by the Minimax algorithm, featuring Alpha-Beta pruning for optimized decision-making.",
-    problem: "Standard game logic often feels predictable or computationally expensive when calculating future outcomes.",
-    solution: "Implemented a recursive Minimax engine with Alpha-Beta pruning to reduce the search space, ensuring a perfect game every time with zero latency.",
-    stack: ["JavaScript (ES6+)", "CSS3 (Modern UI)", "HTML5"],
-    github: "https://github.com/Momo153-sys/Tic-Tac-Toe-with-AI",
-    demo: "https://momo153-sys.github.io/Tic-Tac-Toe-with-AI/",
     accent: "from-accent/30 to-primary/20",
-},
+  },
   {
-    title: "Millionaire: Interactive Quiz Engine",
+    title: "MoShop — E-Commerce Platform",
     summary:
-      "A high-stakes trivia platform featuring complex game-state management, dynamic DOM rendering, and probability-based assistant logic.",
-    problem: "Static quizzes lack the tension and multi-layered logic found in broadcast-style game shows.",
-    solution: "Developed a centralized quiz engine in Vanilla JS that handles conditional win-states, session persistence, and simulated lifeline algorithms (50/50, Public Vote).",
-    stack: ["JavaScript (ES6)", "Bootstrap 5", "HTML5", "CSS3"],
-    github: "https://github.com/Momo153-sys/Who-wants-to-be-a-millionaire",
-    demo: "https://momo153-sys.github.io/Who-wants-to-be-a-millionaire/",
-    accent: "from-primary/30 to-accent/20",
-},
-  {
-    title: "MoBlog App",
-    summary:
-      "A complete content management system with server-side rendering, persistent sessions, and a dynamic NoSQL database.",
-    problem: "Static content platforms lack the flexibility for user-driven data and secure content management.",
-    solution: "Built a robust Node.js/Express server using EJS for dynamic templating and MongoDB for flexible data persistence and complex querying.",
-    stack: ["Node.js", "Express", "MongoDB", "EJS", "Bootstrap"],
-    github: "https://github.com/Momo153-sys/blog-project",
-    demo: "https://github.com/Momo153-sys/blog-project", 
-    accent: "from-accent/30 to-primary/20",
-},
-{
-    title: "MoShop App",
-    summary:
-      "A feature-rich marketplace platform supporting dual-role authentication, dynamic cart orchestration, and automated order processing.",
-    problem: "Coordinating real-time inventory updates and secure payment/order transitions across different user permissions.",
-    solution: "Engineered an Express-based backend with MongoDB to manage a complex state machine for orders (Pending/Fullfilled) and implemented Multer-based media pipelines for product management.",
-    stack: ["Node.js", "Express", "MongoDB", "Bcrypt", "Multer", "EJS"],
+      "A marketplace application featuring user authentication, product management, shopping carts, and order processing.",
+    problem:
+      "Building an e-commerce application requires coordinating user permissions, product data, shopping cart state, and order workflows.",
+    solution:
+      "Developed a Node.js and Express backend with MongoDB, implementing authentication, product management, media uploads, and order management.",
+    stack: [
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Bcrypt",
+      "Multer",
+      "EJS",
+      "Bootstrap",
+    ],
     github: "https://github.com/Momo153-sys/shop-project",
-    demo: "https://github.com/Momo153-sys/shop-project",
     accent: "from-primary/30 to-accent/20",
-},
+  },
 ] as const;
+
 
 export const timeline = [
   {
     kind: "work",
-    title: "Software Developer",
+    title: "Full-Stack Developer",
     org: "REMAX WISE",
     location: "Lisbon, Portugal (Remote)",
-    period: "Feb 2025 — Sept 2025",
+    period: "Feb 2025 — Sep 2025",
     points: [
-      "Architected a production-ready real estate platform using Next.js and TypeScript, optimizing for SEO and Core Web Vitals.",
-      "Integrated AI-powered assistants to automate property inquiries and enhance customer engagement workflows.",
-      "Developed a headless CMS ecosystem using Sanity Studio for dynamic, real-time content management.",
+      "Developed a real estate platform using Next.js and TypeScript, with a focus on usability, performance, and search engine visibility.",
+      "Integrated an AI-powered assistant using Groq to support property-related inquiries and improve user interactions.",
+      "Implemented Sanity as a headless CMS to manage and deliver dynamic website content.",
     ],
   },
   {
@@ -139,33 +296,43 @@ export const timeline = [
     title: "Full-Stack Developer Intern",
     org: "Eman Halıcılık San. Tic. Ltd. Şti.",
     location: "Istanbul, Turkey",
-    period: "April 2025 — Oct 2025",
+    period: "Apr 2025 — Oct 2025",
     points: [
-      "Orchestrated large-scale product and sales data synchronization across global marketplaces (Amazon, Trendyol, Hepsiburada).",
-      "Enhanced enterprise website performance and security, focusing on horizontal scalability for high-traffic sales periods.",
-      "Automated internal data reporting tools to provide actionable insights for multi-market operations.",
+      "Worked on product and sales data synchronization across marketplaces, including Amazon, Trendyol, and Hepsiburada.",
+      "Contributed to website improvements and internal tools supporting the company's e-commerce operations.",
+      "Worked with product data and reporting workflows across multiple sales channels.",
     ],
   },
   {
     kind: "work",
-    title: "Application Full-Stack Developer Intern",
+    title: "Software Developer Intern",
     org: "Proceedit",
     location: "Barcelona, Spain (Remote)",
-    period: "Feb 2024 — Aug 2024",
+    period: "Feb 2024 — Oct 2024",
     points: [
-      "Developed responsive cross-platform UI components using Flutter and Dart for enterprise-level applications.",
-      "Optimized production PostgreSQL databases and authored Python automation scripts to streamline backend services.",
-      "Managed cloud-based development workflows and infrastructure deployments within the AWS ecosystem.",
+      "Developed cross-platform application components using Flutter and FlutterFlow.",
+      "Worked with PostgreSQL and GraphQL, including database integration and troubleshooting data-fetching issues.",
+      "Contributed to cloud-based development workflows using AWS and implemented reusable application components.",
+    ],
+  },
+  {
+    kind: "edu",
+    title: "M.Sc. Information Technology",
+    org: "Altınbaş University",
+    location: "Istanbul, Turkey",
+    period: "2026 — Present",
+    points: [
+      "Pursuing graduate studies in Information Technology, with an interest in software engineering and applied AI.",
     ],
   },
   {
     kind: "edu",
     title: "B.Sc. Computer Engineering",
-    org: "Altinbas University",
-    period: "2022 — 2026 (Expected)",
+    org: "Altınbaş University",
+    location: "Istanbul, Turkey",
+    period: "2022 — 2026",
     points: [
-      "Final year student focusing on the intersection of Control Systems (PID, Logic) and Full-Stack Software Engineering.",
-      "Dean's List / Relevant Coursework: Data Structures, AI for Communication, and Industrial Automation.",
+      "Completed undergraduate studies in Computer Engineering, developing a foundation in software development, algorithms, databases, and machine learning.",
     ],
   },
 ] as const;

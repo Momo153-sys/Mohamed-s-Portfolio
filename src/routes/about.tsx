@@ -3,6 +3,7 @@ import { Section } from "@/components/site/Section";
 import { SkillsGrid } from "@/components/site/SkillsGrid";
 import { Sparkles, Target, Users } from "lucide-react";
 
+
 export const Route = createFileRoute("/about")({
   head: () => ({
     meta: [
@@ -10,39 +11,42 @@ export const Route = createFileRoute("/about")({
       {
         name: "description",
         content:
-          "Full-stack software engineer specializing in real-time systems, scalable architecture, and performance-focused applications.",
+          "Computer Engineer and Full-Stack Software Developer building reliable web applications, real-time systems, and machine learning solutions.",
       },
       { property: "og:title", content: "About — Mohamed Samba Doumbia" },
       {
         property: "og:description",
         content:
-          "Engineer focused on building reliable, scalable, and high-performance applications.",
+          "Explore Mohamed Samba Doumbia's background, projects, and experience in full-stack software engineering, AI integration, and machine learning.",
       },
     ],
   }),
   component: About,
 });
 
+
+
 const traits = [
   {
     icon: Sparkles,
     title: "Engineering craft",
     body:
-      "I focus on building systems that feel fast, reliable, and intuitive  from rendering performance to clean architecture.",
+      "I build systems that are fast, reliable, and intuitive, with a strong focus on performance, maintainability, and clean architecture.",
   },
   {
     icon: Target,
     title: "Outcome-driven",
     body:
-      "I prioritize work that improves real outcomes  performance, reliability, and user experience not just shipping features.",
+      "I focus on solving real problems, improving system performance, and delivering solutions that create meaningful value for users.",
   },
   {
     icon: Users,
     title: "Team impact",
     body:
-      "I contribute beyond code by documenting decisions, simplifying systems, and helping teams move faster.",
+      "I contribute beyond writing code through clear documentation, thoughtful collaboration, and simplifying complex technical challenges.",
   },
 ];
+
 
 function About() {
   return (
