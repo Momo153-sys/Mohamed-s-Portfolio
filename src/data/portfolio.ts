@@ -6,7 +6,7 @@ export const profile = {
   email: "mohameddoum2000@gmail.com",
   github: "https://github.com/Momo153-sys",
   linkedin: "https://www.linkedin.com/in/mohamed-samba-doumbia-136072238/",
-  resume: "/public/Resume.pdf",
+  resume: "/Resume.pdf",
 };
 
 
