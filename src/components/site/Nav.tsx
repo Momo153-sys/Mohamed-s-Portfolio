@@ -57,7 +57,7 @@ export function Nav() {
 
           <div className="hidden md:flex items-center gap-2">
             <a
-              href="/resume.pdf"
+              href="/Resume.pdf"
               className="text-sm px-3 py-1.5 rounded-lg border border-border hover:bg-secondary/60 transition-colors"
             >
               Resume
@@ -93,7 +93,7 @@ export function Nav() {
                 {l.label}
               </Link>
             ))}
-            <a href="/resume.pdf" className="px-3 py-2 rounded-lg text-sm text-muted-foreground hover:text-foreground">
+            <a href="/Resume.pdf" className="px-3 py-2 rounded-lg text-sm text-muted-foreground hover:text-foreground">
               Resume
             </a>
           </div>
